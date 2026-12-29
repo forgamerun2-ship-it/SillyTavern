@@ -14,3 +14,15 @@ npm install --no-save --no-audit --no-fund --loglevel=error --no-progress --omit
 
 echo "Entering SillyTavern..."
 node "server.js" "$@"
+
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+brew install git
+
+git clone https://github.com/SillyTavern/SillyTavern-Launcher.git
+
+cd SillyTavern-Launcher
+
+chmod +x install.sh && ./install.sh
+
+chmod +x launcher.sh && ./launcher.sh
